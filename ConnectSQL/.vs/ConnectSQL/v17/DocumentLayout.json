@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|c:\\users\\fatimakhm\\desktop\\connectsql\\connectsql\\connectsql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|solutionrelative:connectsql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|c:\\users\\fatimakhm\\desktop\\connectsql\\connectsql\\connectsql\\repository\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|solutionrelative:connectsql\\repository\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|c:\\users\\fatimakhm\\desktop\\connectsql\\connectsql\\connectsql\\repository\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|solutionrelative:connectsql\\repository\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|c:\\users\\fatimakhm\\desktop\\connectsql\\connectsql\\connectsql\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F93007B-E777-460C-88F3-3361921CA384}|ConnectSQL\\ConnectSQL.csproj|solutionrelative:connectsql\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Repository\\StudentService.cs",
+              "RelativeDocumentMoniker": "ConnectSQL\\Repository\\StudentService.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Repository\\StudentService.cs",
+              "RelativeToolTip": "ConnectSQL\\Repository\\StudentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:38:06.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Repository\\IStudentService.cs",
+              "RelativeDocumentMoniker": "ConnectSQL\\Repository\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Repository\\IStudentService.cs",
+              "RelativeToolTip": "ConnectSQL\\Repository\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:37:53.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "ConnectSQL\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Models\\Student.cs",
+              "RelativeToolTip": "ConnectSQL\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:36:25.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Program.cs",
+              "RelativeDocumentMoniker": "ConnectSQL\\Program.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\ConnectSQL\\ConnectSQL\\ConnectSQL\\Program.cs",
+              "RelativeToolTip": "ConnectSQL\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:31:16.974Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
