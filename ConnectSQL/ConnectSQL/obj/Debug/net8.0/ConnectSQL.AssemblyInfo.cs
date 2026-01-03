@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConnectSQL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3213bf895ebe4501f08ec317c26dc97107465540")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConnectSQL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConnectSQL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

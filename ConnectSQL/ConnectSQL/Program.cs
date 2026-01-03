@@ -31,13 +31,9 @@ namespace ConnectSQL
             };
 
 
-
-
             IStudentService studentService = new StudentService();
             
         
-
-
             studentService.UpdateStudent(new Student
             {
                 Id = 2,
